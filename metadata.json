@@ -1,0 +1,6 @@
+{
+  "name": "스타링크 (StarLink)",
+  "description": "나만의 별자리 SD 파트너와 함께 밤하늘의 별을 한 번에 이어 완성하는 힐링 캐주얼 별자리 퍼즐 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
